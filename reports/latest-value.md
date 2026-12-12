@@ -1,14 +1,14 @@
-# World Cup value scan — 2026-12-11 23:48 UTC
+# World Cup value scan — 2026-12-12 22:33 UTC
 
 Line-shop discrepancies vs the sharp consensus (model anchored to market).
 These are small, perishable, and not a proven edge — verify before betting.
 
 ```
-0 upcoming events with odds  |  quota left: 362  (used 138)
+0 upcoming events with odds  |  quota left: 356  (used 144)
 
 
 Value scan (model anchored to sharp market, line-shopped):
   No line-shopping value vs the sharp line (as expected most days).
 
-quota remaining: 362
+quota remaining: 356
 ```
