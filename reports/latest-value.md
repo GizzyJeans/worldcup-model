@@ -1,4 +1,4 @@
-# World Cup value scan — 2026-12-26 13:34 UTC
+# World Cup value scan — 2026-12-27 13:47 UTC
 
 Line-shop discrepancies vs the sharp consensus (model anchored to market).
 These are small, perishable, and not a proven edge — verify before betting.
